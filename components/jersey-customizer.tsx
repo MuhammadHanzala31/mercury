@@ -133,22 +133,22 @@ export default function JerseyCustomizer() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
+    <div className="min-h-screen bg-gradient-to-br from-slate-400 via-slate-500 to-slate-500 text-white">
       {/* Header */}
-      <header className="border-b border-slate-700 bg-slate-900/50 backdrop-blur-sm sticky top-0 z-50">
+      <header className="border-b border-slate-700 bg-slate-600 backdrop-blur-sm sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-4">
             <Button variant="ghost" size="icon" onClick={() => setSidebarOpen(!sidebarOpen)} className="lg:hidden">
               {sidebarOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </Button>
             <div>
-              <h1 className="text-2xl font-bold text-blue-400">Jersey Customizer</h1>
+              <h1 className="text-2xl font-bold text-blue-300">Jersey Customizer</h1>
               <p className="text-sm text-gray-400">Design your custom kits</p>
             </div>
           </div>
 
           <Tabs value={mainTab} onValueChange={setMainTab} className="w-auto">
-            <TabsList className="bg-slate-800">
+            <TabsList className="bg-slate-500">
               <TabsTrigger value="customize">Customize</TabsTrigger>
               <TabsTrigger value="checkout">Checkout</TabsTrigger>
             </TabsList>
